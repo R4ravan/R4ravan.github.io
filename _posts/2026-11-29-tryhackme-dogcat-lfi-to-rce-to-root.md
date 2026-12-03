@@ -4,7 +4,7 @@ date: 2026-11-29 15:30:00 +0530
 categories: [TryHackMe, File Inclusion]
 tags: [tryhackme, lfi, rce, log-poisoning, privilege-escalation, docker, burp-suite]
 image:
-  path: /assets/img/posts/covers/tryhackme-dogcat.svg
+  path: /assets/img/posts/covers/dogcat_lfi_rce_root_cover_titled.png
   alt: "dogcat — LFI to RCE to Root"
 description: "A PHP image gallery includes user-controlled files. Abuse the view/ext parameters for LFI, poison the Apache access log for RCE, land a reverse shell, and escalate to root via sudo env — then pivot through a host-mounted backup script."
 ---
